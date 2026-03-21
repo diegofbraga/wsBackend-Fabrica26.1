@@ -80,7 +80,7 @@ DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
         'NAME': os.environ.get('DB_NAME', 'filmes_db'),
-        'USER': os.environ.get('DB_USER', 'usuario_filmes'),
+        'USER': os.environ.get('DB_USER', 'usuario_db'),
         'PASSWORD': os.environ.get('DB_PASS', 'senha_secreta'),
         'HOST': os.environ.get('DB_HOST', 'db'),
         'PORT': '5432',
