@@ -41,7 +41,6 @@ Para que o sistema de busca funcione, é necessário gerar uma chave de API grat
 Acesse omdbapi.com/apikey.aspx e gere a sua chave.
 
 Abra o arquivo filmes/services.py e substitua a variável OMDB_API_KEY pela sua nova chave.
-(Nota: em um ambiente de produção, esta chave ficaria isolada em um arquivo .env, mas foi mantida no código para facilitar testes locais).
 
 3. Suba a infraestrutura via Docker
 No terminal, dentro da pasta raiz do projeto, execute o comando abaixo para construir as imagens e subir o banco de dados e o servidor web:
